@@ -1,7 +1,7 @@
 {
- "key": "993d5d17",
+ "key": "5feca933",
  "stars": 0,
- "contributions": 2213,
+ "contributions": 2210,
  "repos": 18,
  "followers": 2,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
