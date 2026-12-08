@@ -1,5 +1,5 @@
 {
- "key": "df215889",
+ "key": "525c3ce5",
  "stars": 0,
  "contributions": 2208,
  "repos": 17,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "TypeScript",
-   2329129
+   2332062
   ],
   [
    "CSS",
@@ -23,7 +23,7 @@
   ],
   [
    "MDX",
-   24785
+   26054
   ],
   [
    "Lua",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
