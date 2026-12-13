@@ -1,17 +1,17 @@
 {
- "key": "112ad5c7",
+ "key": "d6582f89",
  "stars": 0,
- "contributions": 2485,
+ "contributions": 2487,
  "repos": 18,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   3631556
+   3628711
   ],
   [
    "CSS",
-   613975
+   611164
   ],
   [
    "Python",
@@ -23,7 +23,7 @@
   ],
   [
    "MDX",
-   42373
+   42399
   ],
   [
    "Lua",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 3,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 15,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 1,
@@ -141,10 +104,23 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 3,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
