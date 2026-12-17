@@ -1,17 +1,21 @@
 {
- "key": "9f0e1e52",
+ "key": "d00bbc3b",
  "stars": 0,
- "contributions": 2622,
+ "contributions": 3024,
  "repos": 18,
  "followers": 3,
  "languages": [
   [
    "TypeScript",
-   3958290
+   4059210
   ],
   [
    "CSS",
-   927526
+   936038
+  ],
+  [
+   "MDX",
+   136097
   ],
   [
    "Python",
@@ -20,10 +24,6 @@
   [
    "JavaScript",
    67176
-  ],
-  [
-   "MDX",
-   43365
   ],
   [
    "Lua",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 62,
+    "c": 63,
     "day": 17,
     "today": true
    },
